@@ -6,7 +6,7 @@ This project is a high-level landing page inspired by the Apple ecosystem, focus
 
 ---
 
-### 📍 Why this Project?
+### 📍 Why this Project?1
 
 This project was developed with a focus on **visual fidelity** and **performance**. It recreates the Apple browsing experience, using an elegant dark mode interface, fluid animations, and modern interactivity.
 
